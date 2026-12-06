@@ -52,6 +52,11 @@ p{text-wrap:pretty}
 .foot p{margin:0}
 .credit{font-family:var(--head);font-weight:500;font-size:1.125rem}
 .credit a{color:var(--cloud);text-decoration:underline;text-decoration-color:var(--ice);text-underline-offset:.3em}
+.credit{color:var(--cloud);white-space:nowrap;font-size:clamp(.9375rem,4vw,1.125rem)}
+.credit a.btuff-company{display:inline-flex;align-items:center;gap:.3em;text-decoration:none;border-bottom:1px solid var(--ice);padding-bottom:1px}
+.credit a.btuff-company:hover{border-bottom-color:var(--cloud)}
+.credit a.btuff-company:focus-visible{outline:2px solid var(--ice);outline-offset:4px;border-radius:2px}
+.credit .btuff-company img{display:block;height:.6em;width:auto}
 .legal{max-width:36rem;font-size:.9375rem}
 
 @media (max-width:52rem){
