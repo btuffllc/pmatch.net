@@ -255,6 +255,15 @@ input::placeholder{color:var(--mute);opacity:1}
   background:var(--ink);
   appearance:auto;
 }
+
+.field.beta .hint{margin:.4rem 0 0}
+.beta-check{
+  align-items:flex-start;
+  font-weight:550;
+  line-height:1.35;
+  text-wrap:pretty;
+}
+.beta-check input{margin-top:.2em}
 .hp{
   position:absolute;
   left:-9999px;
@@ -327,10 +336,10 @@ button[type="submit"]:disabled{opacity:.55;cursor:not-allowed;transform:none}
 }
 .foot-grid{
   display:flex;
-  flex-wrap:wrap;
-  justify-content:space-between;
-  gap:1rem 3rem;
-  align-items:baseline;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+  gap:.65rem;
 }
 .foot p{margin:0}
 .credit{
@@ -355,9 +364,9 @@ button[type="submit"]:disabled{opacity:.55;cursor:not-allowed;transform:none}
   border-radius:2px;
 }
 .credit .btuff-company img{display:block;height:.6em;width:auto}
-.foot-end{max-width:36rem}
-.legal{max-width:36rem;font-size:.9375rem}
-.foot-contact{margin-top:.5rem}
+.foot-end{max-width:48rem;display:flex;flex-direction:column;align-items:center;gap:.4rem}
+.legal{max-width:48rem;font-size:.8125rem;line-height:1.45}
+.foot-contact{margin-top:0}
 .credit .copy{font:inherit;color:inherit;letter-spacing:inherit;white-space:nowrap}
 @media (max-width:640px){.credit{white-space:normal}}
 @media (prefers-reduced-motion:reduce){

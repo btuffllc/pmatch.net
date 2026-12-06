@@ -118,6 +118,8 @@
     p.set("neighborhood", val("neighborhood"));
     p.set("play", playValues().join(","));
     p.set("source", val("source"));
+    var betaBox = document.getElementById("beta");
+    p.set("beta", (betaBox && betaBox.checked) ? "yes" : "");
     p.set("_honey", document.getElementById("website").value);
     p.set("_elapsed_ms", String(Date.now() - loadedAt));
     p.set("_page", location.href);
