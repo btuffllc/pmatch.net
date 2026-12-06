@@ -66,3 +66,6 @@ p{text-wrap:pretty}
   .logo{margin-left:-.8rem}
 }
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+
+.credit .copy{font:inherit;color:inherit;letter-spacing:inherit;white-space:nowrap}
+@media (max-width:640px){.credit{white-space:normal}}
