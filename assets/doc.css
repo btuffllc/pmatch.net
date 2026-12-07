@@ -1,0 +1,23 @@
+/* Long-form pages: terms, privacy, support. */
+.doc{
+  max-width:46rem;
+  padding:clamp(1.5rem,4vh,2.75rem) 0 clamp(3rem,8vh,5rem);
+}
+.doc-nav{display:flex;gap:1.25rem;margin:0 0 1.75rem;font-size:1rem;font-weight:550}
+.doc-nav a{color:var(--cloud);text-decoration:none;border-bottom:2px solid transparent;padding-bottom:2px}
+.doc-nav a:hover{border-bottom-color:var(--ice)}
+.doc-nav a[aria-current="page"]{color:var(--ball);border-bottom-color:var(--ball)}
+.doc .updated{margin:.85rem 0 0;color:var(--mute);font-size:1rem}
+.doc h2{margin:2.25rem 0 .75rem;color:var(--ball);font-size:1.375rem}
+.doc h3{margin:1.5rem 0 .4rem;font-size:1.125rem;font-weight:650;color:var(--cream)}
+.doc p{margin:.85rem 0 0;text-wrap:pretty}
+.doc ul{margin:.85rem 0 0;padding-left:1.25rem}
+.doc li{margin:.4rem 0 0;text-wrap:pretty}
+.doc dl.data{margin:1rem 0 0}
+.doc dl.data dt{margin:1.1rem 0 0;font-weight:650;color:var(--cream)}
+.doc dl.data dd{margin:.3rem 0 0;color:var(--cloud);text-wrap:pretty}
+.doc article a{color:var(--cloud);text-decoration:underline;text-decoration-color:var(--ice);text-underline-offset:.3em}
+.doc article a:hover{text-decoration-color:var(--cloud)}
+.doc .callout{margin:1.75rem 0 0;padding:1.25rem 1.25rem 1.4rem;background:var(--slate);border:1px solid var(--line);border-left:4px solid var(--ball)}
+.doc .callout h2{margin:0}
+.foot-contact a{white-space:nowrap}
